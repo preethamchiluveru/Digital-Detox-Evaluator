@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block code %}
+ <!-- ======= Hero Section ======= -->
+ <link rel="stylesheet" href="static/styles/log_form.css"> 
+    <div class="register">
+        <form action="{% url 'login' %}" method="post">
+            {% csrf_token %}
+            <h2>Login</h2>
+
+            <div>
+                <label for="email">Your Email</label>
+                <input type="email" name="email" id="email" placeholder="Your Email" />
+            </div>
+
+            <div>
+                <label for="password">Password</label>
+                <input type="password" name="password" id="password" placeholder="Password" />
+            </div>
+
+            <div>
+                <button type="submit">LOGIN</button>
+            </div>
+        </form>
+    </div>
+{% endblock %}

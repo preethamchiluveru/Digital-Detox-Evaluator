@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block code %}
+<section id="hero">
+    <div class="hero-container">
+        <div class="bg-text">
+            <h1>Smartphone Addiction</h1>
+            <h2>Machine Learning Model for Prediction of Smartphone Addiction</h2>
+        </div>
+    </div>
+</section>
+
+<style>
+    #hero {
+        width: 100%;
+        height: 100vh;
+        background: url('{% static "images/pic.png" %}') no-repeat center center;
+        background-size: cover;
+    }
+
+    .hero-container {
+        max-width: 1200px;
+        padding: 0 170px;
+        position: relative;
+        color: #fff;
+        text-align: center;
+    }
+
+    .hero-container h1 {
+        font-size: 3.5rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        margin-bottom: 20px;
+    }
+
+    .bg-text {
+        background: rgba(0, 0, 0, 0.7);
+        padding: 20px 40px;
+        border-radius: 10px;
+    }
+</style>
+{% endblock %}
