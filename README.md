@@ -27,5 +27,3 @@ We experimented with **three supervised classification algorithms**:
 The best-performing model can be selected for deployment after evaluation.
 
 ---
-
-## 📂 Project Structure
